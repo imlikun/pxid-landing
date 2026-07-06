@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PXID – Smart Mobility OEM/ODM Manufacturer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/pages/home.css?v=hero-overlay-clear">
+</head>
+<body data-lang="en" data-scheme="blue">
+    <!-- 1. NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="首页.html" class="logo">
+                <div class="logo-icon">P</div>
+                <div class="logo-text"><span class="logo-name">PXID</span><span class="logo-sub lang-en">OEM/ODM Manufacturer</span><span class="logo-sub lang-zh">OEM/ODM 制造商</span></div>
+            </a>
+            <div class="nav-links">
+                <a href="首页.html" class="active"><span class="lang-en">Home</span><span class="lang-zh">首页</span></a>
+                <a href="产品.html"><span class="lang-en">Products</span><span class="lang-zh">产品</span></a>
+                <a href="odm 服务.html"><span class="lang-en">ODM Services</span><span class="lang-zh">ODM 服务</span></a>
+                <a href="新闻页.html"><span class="lang-en">News</span><span class="lang-zh">新闻</span></a>
+                <a href="about us.html"><span class="lang-en">About Us</span><span class="lang-zh">关于我们</span></a>
+                <a href="报价页面.html" class="nav-cta"><span class="lang-en">Get Quote</span><span class="lang-zh">获取报价</span></a>
+                <button class="scheme-switch" onclick="toggleScheme()" title="切换蓝/绿色调"><i class="fas fa-palette"></i></button>
+                <button class="lang-switch" onclick="toggleLang()"><span class="lang-en">中文</span><span class="lang-zh">English</span></button>
+            </div>
+            <button class="mobile-lang-switch" onclick="toggleLang()"><i class="fas fa-globe"></i><span class="lang-label-en">EN</span><span class="lang-sep">/</span><span class="lang-label-zh">中文</span></button>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+        </div>
+        <div class="mobile-menu-panel" aria-hidden="true">
+            <div class="container mobile-menu-card">
+                <div class="mobile-menu-head">
+                    <div>
+                        <div class="mobile-menu-title"><span class="lang-en">Menu</span><span class="lang-zh">导航菜单</span></div>
+                        <div class="mobile-menu-sub"><span class="lang-en">PXID OEM/ODM Manufacturer</span><span class="lang-zh">PXID OEM/ODM 制造商</span></div>
+                    </div>
+                    <button class="mobile-menu-close" type="button" aria-label="Close menu"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="mobile-menu-list">
+                    <a class="mobile-menu-item" href="首页.html"><i class="fas fa-house"></i><span class="lang-en">Home</span><span class="lang-zh">首页</span></a>
+                    <a class="mobile-menu-item" href="产品.html"><i class="fas fa-bicycle"></i><span class="lang-en">Products</span><span class="lang-zh">产品中心</span></a>
+                    <a class="mobile-menu-item" href="odm 服务.html"><i class="fas fa-industry"></i><span class="lang-en">ODM Services</span><span class="lang-zh">ODM 服务</span></a>
+                    <a class="mobile-menu-item" href="新闻页.html"><i class="fas fa-newspaper"></i><span class="lang-en">News</span><span class="lang-zh">新闻动态</span></a>
+                    <a class="mobile-menu-item" href="about us.html"><i class="fas fa-building"></i><span class="lang-en">About Us</span><span class="lang-zh">关于我们</span></a>
+                    <a class="mobile-menu-item mobile-menu-quote" href="报价页面.html"><i class="fas fa-paper-plane"></i><span class="lang-en">Get Quote</span><span class="lang-zh">获取报价</span></a>
+                </div>
+                <div class="mobile-menu-tools">
+                    <button type="button" onclick="toggleLang()"><i class="fas fa-globe"></i><span class="lang-en">中文</span><span class="lang-zh">English</span></button>
+                    <button type="button" onclick="toggleScheme()"><i class="fas fa-palette"></i><span class="lang-en">Color</span><span class="lang-zh">配色</span></button>
+                </div>
+                <div class="mobile-menu-contact">
+                    <a href="mailto:inquiry@pxid.com"><i class="fas fa-envelope"></i> inquiry@pxid.com</a>
+                    <a href="tel:+8618936381099"><i class="fas fa-phone"></i> +86 189 3638 1099</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO -->
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline onerror="this.style.display='none'" poster="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'><rect fill='%230a1a2f' width='800' height='600'/></svg>"><source src="hero-video.mp4" type="video/mp4"></video>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content" id="heroContent">
+            <div class="hero-badge"><span class="lang-en">OEM/ODM Manufacturer Since 2011</span><span class="lang-zh">OEM/ODM 制造服务商 · 始于2011</span></div>
+            <h1><span class="lang-en">E-Bikes, E-Scooters & E-Motorcycles. Your Brand, Our Factory.</span><span class="lang-zh">电动自行车、滑板车、摩托车。您的品牌，我们的工厂。</span></h1>
+            <p class="hero-desc lang-en">OEM & ODM manufacturing since 2011. 40+ R&D engineers. 200+ patents. 200,000+ units/year. MOQ from 50 units.</p>
+            <p class="hero-desc lang-zh">2011 年起专业 OEM/ODM 制造。40+ 研发工程师。200+ 专利。年产 20 万+ 台。50 台起订。</p>
+            <div class="hero-buttons">
+                <a href="报价页面.html" class="btn-primary"><i class="fas fa-envelope"></i> <span class="lang-en">Request a Quote</span><span class="lang-zh">索取报价</span></a>
+                <a href="#factory" class="btn-hero-white"><i class="fas fa-play"></i> <span class="lang-en">See Our Factory</span><span class="lang-zh">查看工厂</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TRUST STRIP -->
+    <div class="trust-strip"><div class="container trust-items">
+        <div class="trust-item"><div class="num">13+</div><div class="label lang-en">Years OEM/ODM</div><div class="label lang-zh">年OEM/ODM经验</div></div>
+        <div class="trust-item"><div class="num">40+</div><div class="label lang-en">R&D Engineers</div><div class="label lang-zh">研发工程师</div></div>
+        <div class="trust-item"><div class="num">200+</div><div class="label lang-en">International Patents</div><div class="label lang-zh">国际专利</div></div>
+        <div class="trust-item"><div class="num">200K+</div><div class="label lang-en">Units/Year Capacity</div><div class="label lang-zh">台/年产能</div></div>
+        <div class="trust-item"><i class="fas fa-check-circle" style="color:var(--brand-accent);margin-right:4px;"></i> ISO 9001<div class="label lang-en">Certified</div><div class="label lang-zh">认证</div></div>
+        <div class="trust-item"><i class="fas fa-check-circle" style="color:var(--brand-accent);margin-right:4px;"></i> CE / UL<div class="label lang-en">Compliant</div><div class="label lang-zh">合规</div></div>
+    </div></div>
+
+    <!-- 4. TRUSTED BY LEADING BRANDS -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Trusted by Leading Brands</span><span class="lang-zh">领先品牌信赖之选</span></h2>
+            <p class="section-sub"><span class="lang-en">Partnering with top brands across 30+ countries for over a decade.</span><span class="lang-zh">十余年来与30多个国家的领先品牌深度合作。</span></p>
+        </div>
+        <div class="client-grid">
+            <div class="client-logo">YADI 雅迪</div>
+            <div class="client-logo">AIMA 爱玛</div>
+            <div class="client-logo">HIMIWAY</div>
+            <div class="client-logo">ONEBOT</div>
+            <div class="client-logo">FREEMILE</div>
+            <div class="client-logo">WHEELS</div>
+        </div>
+    </div>
+
+    <!-- 5. CERTIFIED FOR YOUR TARGET MARKET -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Certified for Your Target Market</span><span class="lang-zh">目标市场认证合规</span></h2>
+            <p class="section-sub"><span class="lang-en">Products certified for EU, North America, and Asia-Pacific — ready to sell.</span><span class="lang-zh">产品已通过欧盟、北美和亚太认证，全球销售无忧。</span></p>
+        </div>
+        <div>
+            <div class="cert-group">
+                <div class="cert-group-title"><i class="fas fa-globe-europe"></i> <span class="lang-en">Europe</span><span class="lang-zh">欧洲</span></div>
+                <div class="cert-grid">
+                    <div class="cert-badge"><i class="fas fa-shield-alt"></i><div class="cert-name">CE</div><div class="cert-desc lang-en">European Standard</div><div class="cert-desc lang-zh">欧洲标准</div></div>
+                    <div class="cert-badge"><i class="fas fa-bicycle"></i><div class="cert-name">EN 15194</div><div class="cert-desc lang-en">E-Bike Standard</div><div class="cert-desc lang-zh">电动自行车标准</div></div>
+                    <div class="cert-badge"><i class="fas fa-leaf"></i><div class="cert-name">RoHS</div><div class="cert-desc lang-en">Eco Compliant</div><div class="cert-desc lang-zh">环保合规</div></div>
+                </div>
+            </div>
+            <div class="cert-group">
+                <div class="cert-group-title"><i class="fas fa-globe-americas"></i> <span class="lang-en">North America</span><span class="lang-zh">北美</span></div>
+                <div class="cert-grid">
+                    <div class="cert-badge"><i class="fas fa-check-double"></i><div class="cert-name">UL</div><div class="cert-desc lang-en">Safety Certified</div><div class="cert-desc lang-zh">安全认证</div></div>
+                    <div class="cert-badge"><i class="fas fa-broadcast-tower"></i><div class="cert-name">FCC</div><div class="cert-desc lang-en">EMC Compliance</div><div class="cert-desc lang-zh">电磁兼容</div></div>
+                    <div class="cert-badge"><i class="fas fa-hard-hat"></i><div class="cert-name">CPSC</div><div class="cert-desc lang-en">Consumer Safety</div><div class="cert-desc lang-zh">消费品安全</div></div>
+                </div>
+            </div>
+            <div class="cert-group">
+                <div class="cert-group-title"><i class="fas fa-globe-asia"></i> <span class="lang-en">Asia-Pacific & Global</span><span class="lang-zh">亚太及全球</span></div>
+                <div class="cert-grid">
+                    <div class="cert-badge"><i class="fas fa-torii-gate"></i><div class="cert-name">PSE</div><div class="cert-desc lang-en">Japan Market</div><div class="cert-desc lang-zh">日本市场</div></div>
+                    <div class="cert-badge"><i class="fas fa-star"></i><div class="cert-name">CCC</div><div class="cert-desc lang-en">China Compulsory</div><div class="cert-desc lang-zh">中国强制</div></div>
+                    <div class="cert-badge"><i class="fas fa-certificate"></i><div class="cert-name">ISO 9001</div><div class="cert-desc lang-en">Quality System</div><div class="cert-desc lang-zh">质量体系</div></div>
+                    <div class="cert-badge"><i class="fas fa-file-alt"></i><div class="cert-name">CB</div><div class="cert-desc lang-en">IEC System</div><div class="cert-desc lang-zh">IEC体系</div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. WHY GLOBAL BRANDS CHOOSE PXID -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Why Global Brands Choose PXID</span><span class="lang-zh">全球品牌选择 PXID 的理由</span></h2>
+            <p class="section-sub"><span class="lang-en">Three core differentiators that set us apart from contract manufacturers.</span><span class="lang-zh">三大核心差异化优势，超越普通代工厂。</span></p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-brain"></i></div>
+                <div class="why-num">40+</div>
+                <h3 class="lang-en">R&D Engineers · 200+ Patents</h3>
+                <h3 class="lang-zh">研发工程师 · 200+ 专利</h3>
+                <p class="lang-en">Industrial design, mechanical, electrical, and software teams. 15 international design awards including Red Dot and iF. Turn your concept into a market-ready product.</p>
+                <p class="lang-zh">工业设计、机械、电气和软件团队。荣获 Red Dot、iF 等 15 项国际设计大奖。将您的概念转化为可上市产品。</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-tools"></i></div>
+                <div class="why-num">100%</div>
+                <h3 class="lang-en">In-House Tooling</h3>
+                <h3 class="lang-zh">全流程自主模具</h3>
+                <p class="lang-en">Faster time-to-market, lower tooling costs, and full quality control. Every mold is designed, fabricated, and maintained in our own facility. Reduce time-to-market by 30%.</p>
+                <p class="lang-zh">更快上市、更低模具成本和全流程品质管控。每套模具自主设计、制造和维护，上市时间缩短 30%。</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon"><i class="fas fa-industry"></i></div>
+                <div class="why-num">200K+</div>
+                <h3 class="lang-en">Annual Output · MES-Driven</h3>
+                <h3 class="lang-zh">年产20万+ · MES驱动</h3>
+                <p class="lang-en">200,000+ units annual capacity. MES system ensures 100% component traceability and zero-defect manufacturing. UL and EN compliant production lines.</p>
+                <p class="lang-zh">年产超 20 万台。MES 系统确保 100% 零件可追溯和零缺陷制造。产线通过 UL 和 EN 合规。</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. OUR PRODUCT RANGE -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Our Product Range</span><span class="lang-zh">产品系列</span></h2>
+            <p class="section-sub"><span class="lang-en">Full-category electric mobility products, ready for your brand customization.</span><span class="lang-zh">全品类电动出行产品，为您的品牌定制。</span></p>
+        </div>
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-card-img"><img src="DM_20260701110826_027.JPEG" alt="E-Bikes"></div>
+                <div class="category-card-body">
+                    <h3 class="lang-en">E-Bikes</h3>
+                    <h3 class="lang-zh">电动自行车</h3>
+                    <p class="lang-en">Fat tire, all-terrain, lightweight urban, and folding e-bikes. UL 2849 certified.</p>
+                    <p class="lang-zh">胖胎、全地形、轻量城市和折叠电动自行车。通过 UL 2849 认证。</p>
+                    <div class="models"><span>MANTIS P6</span><span>PXID-P5</span><span>LIGHT-P4</span><span>VOLCON</span></div>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-card-img"><img src="https://cdnus.globalso.com/pxid/MOTA-z3-banner.jpg" alt="E-Motorcycles"></div>
+                <div class="category-card-body">
+                    <h3 class="lang-en">E-Motorcycles</h3>
+                    <h3 class="lang-zh">电动摩托车</h3>
+                    <p class="lang-en">Urban, performance, and off-road e-motorcycles. Red Dot Award winner.</p>
+                    <p class="lang-zh">城市、高性能和越野电动摩托车。红点设计奖获奖产品。</p>
+                    <div class="models"><span>MOTA-Z3</span><span>PX-4</span><span>MOTA-Z1</span></div>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-card-img"><img src="https://cdnus.globalso.com/pxid/f12.jpg" alt="E-Scooters"></div>
+                <div class="category-card-body">
+                    <h3 class="lang-en">E-Scooters</h3>
+                    <h3 class="lang-zh">电动滑板车</h3>
+                    <p class="lang-en">Seated, off-road 3-wheel, lightweight, and comfort/GPS models.</p>
+                    <p class="lang-zh">座驾式、越野三轮、轻量和舒适/GPS 款式。</p>
+                    <div class="models"><span>BESTRIDE F1</span><span>URBAN P3</span><span>W2</span><span>PX-3</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. FEATURED PRODUCTS -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Featured Products</span><span class="lang-zh">明星产品</span></h2>
+            <p class="section-sub"><span class="lang-en">Our best-selling models — fully customizable for your brand.</span><span class="lang-zh">热销型号，全面支持品牌定制。</span></p>
+        </div>
+        <div class="product-scroll">
+            <div class="product-card"><div class="product-card-img"><img src="news-388.jpg" alt="MANTIS P6"></div><div class="product-card-info"><h4>MANTIS P6</h4><div class="prod-spec"><span class="lang-en">20" Fat Tire · 750W/1200W · UL 2849</span><span class="lang-zh">20寸胖胎 · 750W/1200W · UL 2849</span></div><a href="mantis-p6.html" class="prod-link"><span class="lang-en">View Details →</span><span class="lang-zh">查看详情 →</span></a></div></div>
+            <div class="product-card"><div class="product-card-img"><img src="https://cdnus.globalso.com/pxid/MOTA-z3-banner.jpg" alt="MOTA-Z3"></div><div class="product-card-info"><h4>MOTA-Z3</h4><div class="prod-spec"><span class="lang-en">Dual-Motor · Red Dot Award · EU/US/JP</span><span class="lang-zh">双电机 · 红点奖 · EU/US/JP认证</span></div><a href="mota-z3.html" class="prod-link"><span class="lang-en">View Details →</span><span class="lang-zh">查看详情 →</span></a></div></div>
+            <div class="product-card"><div class="product-card-img"><img src="https://cdnus.globalso.com/pxid/2116.jpg" alt="PXID-P5"></div><div class="product-card-info"><h4>PXID-P5</h4><div class="prod-spec"><span class="lang-en">All-Terrain · Fat Tire · Smart App</span><span class="lang-zh">全地形 · 胖胎 · 智能APP</span></div><a href="antelope-p5.html" class="prod-link"><span class="lang-en">View Details →</span><span class="lang-zh">查看详情 →</span></a></div></div>
+            <div class="product-card"><div class="product-card-img"><img src="https://cdnus.globalso.com/pxid/1100.jpg" alt="PX-4"></div><div class="product-card-info"><h4>PX-4</h4><div class="prod-spec"><span class="lang-en">Urban E-Motorcycle · 2000W · 80km/h</span><span class="lang-zh">城市电动摩托车 · 2000W · 80km/h</span></div><a href="px-4.html" class="prod-link"><span class="lang-en">View Details →</span><span class="lang-zh">查看详情 →</span></a></div></div>
+            <div class="product-card"><div class="product-card-img"><img src="https://cdnus.globalso.com/pxid/f12.jpg" alt="BESTRIDE F1"></div><div class="product-card-info"><h4>BESTRIDE F1</h4><div class="prod-spec"><span class="lang-en">Off-Road Scooter · 500W · 40km</span><span class="lang-zh">越野滑板车 · 500W · 40km</span></div><a href="bestride-f1.html" class="prod-link"><span class="lang-en">View Details →</span><span class="lang-zh">查看详情 →</span></a></div></div>
+        </div>
+    </div>
+
+    <!-- 9. INSIDE OUR FACTORY -->
+    <div class="container section" id="factory">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Inside Our Factory</span><span class="lang-zh">工厂实景</span></h2>
+            <p class="section-sub lang-en">25,000m² ISO-certified factory. 200,000+ annual capacity. 48-point QC. See it yourself.</p>
+            <p class="section-sub lang-zh">25,000m² ISO 认证工厂。年产 20 万+ 台。48 项质检。亲眼见证。</p>
+        </div>
+        <div class="factory-showcase">
+            <div class="factory-video-wrap"><video autoplay muted loop playsinline preload="metadata" onerror="this.style.display='none'" poster="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'><rect fill='%2314161a' width='800' height='600'/></svg>"><source src="media/home/factory-overseas-layout.mp4" type="video/mp4"></video><div class="factory-video-overlay"><h3 class="lang-en" style="color:#fff;">Engineered Under One Roof</h3><h3 class="lang-zh" style="color:#fff;">一体化制造</h3><p class="lang-en" style="color:#d0d5dd;">From industrial design to shipping container, every step happens in our ISO‑certified facility.</p><p class="lang-zh" style="color:#d0d5dd;">从工业设计到装柜出货，全流程在ISO认证工厂内完成。</p></div></div>
+            <button class="factory-read-more" type="button">
+                <span class="lang-en">View Details</span>
+                <span class="lang-zh">展开详情</span>
+            </button>
+            <div class="factory-info">
+                <h3 class="lang-en">Engineered Under One Roof</h3><h3 class="lang-zh">一体化制造</h3>
+                <p style="color:var(--text-secondary);margin-bottom:24px;" class="lang-en">PXID operates a 25,000m² integrated manufacturing facility. Complete mass production system covering component sourcing, intelligent warehousing, automated hub motor assembly and full vehicle assembly lines.</p>
+                <p style="color:var(--text-secondary);margin-bottom:24px;" class="lang-zh">PXID 运营着 25,000m² 一体化制造工厂。完整的量产系统涵盖零部件采购、智能仓储、自动化轮毂装配和整车组装线。</p>
+                <div class="highlights"><div class="highlight-item"><div class="val">200,000+</div><div class="lbl lang-en">Annual Capacity</div><div class="lbl lang-zh">年产能</div></div><div class="highlight-item"><div class="val">48</div><div class="lbl lang-en">QC Check Points</div><div class="lbl lang-zh">质检节点</div></div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 10. MANUFACTURING CAPABILITIES -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Manufacturing Capabilities</span><span class="lang-zh">制造能力</span></h2>
+            <p class="section-sub"><span class="lang-en">Six core competencies that deliver quality at scale — the PXID advantage.</span><span class="lang-zh">六大核心竞争力实现规模化高品质交付——PXID 优势所在。</span></p>
+        </div>
+        <div class="capability-grid">
+            <div class="capability-card"><div class="icon-circle"><i class="fas fa-brain"></i></div><h4 class="lang-en">In-House R&D</h4><h4 class="lang-zh">自主研发</h4><p class="lang-en">40+ engineers, 200+ patents. Industrial design, mechanical, electrical and software teams. 15 international design awards.</p><p class="lang-zh">40+ 工程师，200+ 专利。工业设计、机械、电气和软件团队。15 项国际设计大奖。</p></div>
+            <div class="capability-card"><div class="icon-circle"><i class="fas fa-tools"></i></div><h4 class="lang-en">100% In-House Tooling</h4><h4 class="lang-zh">全自主模具</h4><p class="lang-en">Reduce time-to-market by 30%. Micron-level tolerance, independent mold design, fabrication and maintenance.</p><p class="lang-zh">上市时间缩短 30%。微米级精度，自主模具设计、制造和维护。</p></div>
+            <div class="capability-card"><div class="icon-circle"><i class="fas fa-fire-alt"></i></div><h4 class="lang-en">T4/T6 Heat Treatment</h4><h4 class="lang-zh">T4/T6 热处理</h4><p class="lang-en">Standardized heat treatment for aluminum frames. Enhanced strength, toughness, fatigue resistance for scalable ODM production.</p><p class="lang-zh">标准化铝合金车架热处理。增强强度、韧性和抗疲劳性，支持大规模 ODM 生产。</p></div>
+            <div class="capability-card"><div class="icon-circle"><i class="fas fa-spray-can"></i></div><h4 class="lang-en">Integrated Coating Lines</h4><h4 class="lang-zh">一体化涂装线</h4><p class="lang-en">Pretreatment, e-coating, spraying, curing. Powder and water-based coatings. Built for mass production consistency.</p><p class="lang-zh">前处理、电泳、喷涂、固化。粉末和水性涂料。为量产一致性而建。</p></div>
+            <div class="capability-card"><div class="icon-circle"><i class="fas fa-chart-line"></i></div><h4 class="lang-en">MES-Driven Quality</h4><h4 class="lang-zh">MES 驱动品质</h4><p class="lang-en">100% component traceability. Real-time tracking throughout production. Zero-defect manufacturing philosophy.</p><p class="lang-zh">100% 零件可追溯。全流程实时追踪。零缺陷制造理念。</p></div>
+            <div class="capability-card"><div class="icon-circle"><i class="fas fa-dollar-sign"></i></div><h4 class="lang-en">No Anti-Dumping Fee</h4><h4 class="lang-zh">无反倾销税</h4><p class="lang-en">Batteries and motors manufactured in India. Competitive pricing for EU and US markets without anti-dumping duties.</p><p class="lang-zh">电池和电机在印度制造。面向欧盟和美国市场的竞争力定价，无反倾销税。</p></div>
+        </div>
+    </div>
+
+    <!-- 11. R&D PROCESS -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">R&D Process · From Concept to Mass Production</span><span class="lang-zh">研发流程 · 从概念到量产</span></h2>
+            <p class="section-sub"><span class="lang-en">9 steps, 90 days to mass production. See the full journey →</span><span class="lang-zh">9 个步骤，90 天量产。查看完整流程 →</span></p>
+        </div>
+        <div class="process-teaser">
+            <div class="process-step"><div class="step-dot">1</div><h5 class="lang-en">Product Design</h5><h5 class="lang-zh">产品设计</h5><p class="lang-en">Sketch & 3D</p><p class="lang-zh">草图与3D</p></div>
+            <div class="process-step"><div class="step-dot">2</div><h5 class="lang-en">Structural Design</h5><h5 class="lang-zh">结构设计</h5><p class="lang-en">BOM & CAD</p><p class="lang-zh">BOM与CAD</p></div>
+            <div class="process-step"><div class="step-dot">3</div><h5 class="lang-en">Electrical System</h5><h5 class="lang-zh">电控系统</h5><p class="lang-en">BMS & Motor</p><p class="lang-zh">BMS与电机</p></div>
+            <div class="process-step"><div class="step-dot">4</div><h5 class="lang-en">Prototype</h5><h5 class="lang-zh">工程原型</h5><p class="lang-en">15-day delivery</p><p class="lang-zh">15天交付</p></div>
+            <div class="process-step"><div class="step-dot">5</div><h5 class="lang-en">Mold Development</h5><h5 class="lang-zh">模具开发</h5><p class="lang-en">In-house tooling</p><p class="lang-zh">自主模具</p></div>
+            <div class="process-step"><div class="step-dot">6</div><h5 class="lang-en">Frame Manufacturing</h5><h5 class="lang-zh">车架制造</h5><p class="lang-en">CNC & Welding</p><p class="lang-zh">CNC与焊接</p></div>
+            <div class="process-step"><div class="step-dot">7</div><h5 class="lang-en">Paint & Coating</h5><h5 class="lang-zh">涂装线</h5><p class="lang-en">T4/T6 treatment</p><p class="lang-zh">T4/T6处理</p></div>
+            <div class="process-step"><div class="step-dot">8</div><h5 class="lang-en">Testing & Quality</h5><h5 class="lang-zh">测试质检</h5><p class="lang-en">20+ tests</p><p class="lang-zh">20+项测试</p></div>
+            <div class="process-step"><div class="step-dot">9</div><h5 class="lang-en">Mass Production</h5><h5 class="lang-zh">量产</h5><p class="lang-en">200K+/year</p><p class="lang-zh">年产20万+</p></div>
+        </div>
+        <div style="text-align:center;margin-top:24px;"><a href="odm 服务.html" class="btn-outline" style="color:#fff;"><span class="lang-en">Learn Full ODM Process →</span><span class="lang-zh">了解完整ODM流程 →</span></a></div>
+    </div>
+
+    <!-- 12. HOW WE WORK TOGETHER -->
+    <div class="container section">
+        <div class="section-header"><h2 class="section-title"><span class="lang-en">How We Work Together</span><span class="lang-zh">合作模式</span></h2></div>
+        <div class="service-grid">
+            <div class="service-card"><i class="fas fa-cogs"></i><h3 class="lang-en">OEM Manufacturing</h3><h3 class="lang-zh">OEM 贴牌制造</h3><p class="lang-en">Your design, our factory. We handle production, quality control, and shipping.</p><p class="lang-zh">您提供设计，我们制造。负责生产、质检和发货。</p><div class="moq-tag">MOQ 50 <span class="lang-en">units</span><span class="lang-zh">台</span></div></div>
+            <div class="service-card"><i class="fas fa-pencil-ruler"></i><h3 class="lang-en">ODM Solutions</h3><h3 class="lang-zh">ODM 研发方案</h3><p class="lang-en">We design, you sell. Full R&D, tooling, and production under your brand.</p><p class="lang-zh">我们设计，您来销售。贴牌全案研发、模具和量产。</p><div class="moq-tag">MOQ 100 <span class="lang-en">units</span><span class="lang-zh">台</span></div></div>
+            <div class="service-card"><i class="fas fa-handshake"></i><h3 class="lang-en">Joint Development</h3><h3 class="lang-zh">联合开发</h3><p class="lang-en">Co-create exclusive models with shared IP.</p><p class="lang-zh">共创独家车型，共享知识产权。</p><div class="moq-tag"><span class="lang-en">Negotiable MOQ</span><span class="lang-zh">MOQ 可议</span></div></div>
+        </div>
+    </div>
+
+    <!-- 13. FAQ -->
+    <div class="container section">
+        <div class="section-header"><h2 class="section-title"><span class="lang-en">Frequently Asked Questions</span><span class="lang-zh">常见问题</span></h2></div>
+        <div class="faq-list">
+            <div class="faq-item"><div class="faq-question"><span><span class="lang-en">What is the MOQ for OEM/ODM orders?</span><span class="lang-zh">OEM/ODM订单的最低起订量是多少？</span></span><span class="faq-toggle">+</span></div><div class="faq-answer"><p class="lang-en">OEM orders start at 50 units, ODM solutions at 100 units. Joint development projects can negotiate MOQ. Small-batch trial orders are welcome.</p><p class="lang-zh">OEM贴牌订单最低起订量为50台，ODM研发方案最低100台。联合开发项目可协商MOQ。小批量试单欢迎联系我们。</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span><span class="lang-en">How long does it take from concept to mass production?</span><span class="lang-zh">从概念到量产需要多长时间？</span></span><span class="faq-toggle">+</span></div><div class="faq-answer"><p class="lang-en">Standard ODM projects take 4-6 months: industrial design 1 month, engineering 1.5 months, mold making 1 month, trial production 1.5 months. Using existing molds can shorten to 2-3 months. Prototypes delivered in 15 days.</p><p class="lang-zh">标准ODM项目从概念到量产通常需要4-6个月：工业设计1个月，工程开发1.5个月，模具制作1个月，试产验证1.5个月。使用现有公模可缩短至2-3个月。15天交付原型。</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span><span class="lang-en">Can you help with certification for my target market?</span><span class="lang-zh">能帮我做目标市场的认证吗？</span></span><span class="faq-toggle">+</span></div><div class="faq-answer"><p class="lang-en">Yes. Products already have CE/UL/RoHS. For specific country certifications (e.g., US CPSC, Japan PSE), we assist with testing and share costs based on order volume.</p><p class="lang-zh">是的。产品已具备CE/UL/RoHS等基础认证，如需特定国家认证，我们可协助安排测试并根据订单量分担费用。</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span><span class="lang-en">Do you offer after-sales support and spare parts?</span><span class="lang-zh">你们提供售后和配件支持吗？</span></span><span class="faq-toggle">+</span></div><div class="faq-answer"><p class="lang-en">Yes: 3-year warranty on core components, 48h spare parts dispatch, remote tech support, repair manuals and training videos. For large clients, we offer spare parts inventory planning and on-site support.</p><p class="lang-zh">提供核心部件3年质保、48小时内配件发货、远程技术支持、维修手册和培训视频。大客户可提供备件库存建议和现场支持。</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span><span class="lang-en">Can I visit your factory?</span><span class="lang-zh">可以参观工厂吗？</span></span><span class="faq-toggle">+</span></div><div class="faq-answer"><p class="lang-en">Absolutely! We are located in Shenzhen. Please schedule in advance for factory tour, product demo, and technical discussion. Virtual tours also available.</p><p class="lang-zh">非常欢迎！我们位于深圳，请提前预约工厂参观、产品展示和技术交流。也可进行虚拟工厂参观。</p></div></div>
+            <div class="faq-item"><div class="faq-question"><span><span class="lang-en">Can you help with product registration and homologation in my country?</span><span class="lang-zh">你们能协助做产品准入注册吗？</span></span><span class="faq-toggle">+</span></div><div class="faq-answer"><p class="lang-en">Yes. We have experience with product registration and type approval in EU (e.g., CoC, WMI), US (DOT, EPA), Japan (PSE, type approval), and other markets. We guide you through documentation and coordinate with local testing agencies to get your products road-legal.</p><p class="lang-zh">是的。我们在欧盟（如 CoC、WMI）、美国（DOT、EPA）、日本（PSE、型式认证）等市场的产品注册和准入方面有丰富经验。我们协助准备文件并协调当地检测机构，确保产品合法上路。</p></div></div>
+        </div>
+    </div>
+
+    <!-- 14. RECOGNIZED WORLDWIDE -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Recognized Worldwide</span><span class="lang-zh">全球认可</span></h2>
+            <p class="section-sub"><span class="lang-en">Award-winning design. Proven manufacturing. Trusted by global brands.</span><span class="lang-zh">获奖设计。实力制造。全球品牌信赖。</span></p>
+        </div>
+        <div class="awards-section">
+            <div class="awards-grid">
+                <div class="award-card"><i class="fas fa-award"></i><h4>Red Dot Award</h4><p class="lang-en">2024 · 2025</p><p class="lang-zh">2024 · 2025</p></div>
+                <div class="award-card"><i class="fas fa-trophy"></i><h4>iF Design Award</h4><p class="lang-en">2025</p><p class="lang-zh">2025</p></div>
+                <div class="award-card"><i class="fas fa-star"></i><h4>G-MARK</h4><p class="lang-en">Good Design Award</p><p class="lang-zh">优良设计奖</p></div>
+                <div class="award-card"><i class="fas fa-medal"></i><h4>Golden Pin</h4><p class="lang-en">Taiwan Design Award</p><p class="lang-zh">金点设计奖</p></div>
+                <div class="award-card"><i class="fas fa-certificate"></i><h4>Red Star</h4><p class="lang-en">China Design Award</p><p class="lang-zh">红星奖</p></div>
+            </div>
+            <div class="awards-stats">
+                <div class="award-stat"><div class="stat-num">15+</div><div class="stat-label lang-en">International Design Awards</div><div class="stat-label lang-zh">国际设计奖项</div></div>
+                <div class="award-stat"><div class="stat-num">30+</div><div class="stat-label lang-en">Export Countries</div><div class="stat-label lang-zh">出口国家</div></div>
+                <div class="award-stat"><div class="stat-num">200+</div><div class="stat-label lang-en">Distributor Partners</div><div class="stat-label lang-zh">经销商合作伙伴</div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 15. GLOBAL FOOTPRINT -->
+    <div class="container section">
+        <div class="section-header">
+            <h2 class="section-title"><span class="lang-en">Global Footprint</span><span class="lang-zh">全球布局</span></h2>
+            <p class="section-sub"><span class="lang-en">Headquartered in Shenzhen, with offices and partners worldwide.</span><span class="lang-zh">总部深圳，全球设有办事处与合作伙伴。</span></p>
+        </div>
+        <div class="global-map-wrap">
+            <div class="global-dots">
+                <div class="global-dot"><div class="dot-icon"><i class="fas fa-building"></i></div><h5 class="lang-en">Shenzhen, China</h5><h5 class="lang-zh">中国深圳</h5><p class="lang-en">Global HQ · R&D Center</p><p class="lang-zh">全球总部 · 研发中心</p></div>
+                <div class="global-dot"><div class="dot-icon"><i class="fas fa-industry"></i></div><h5 class="lang-en">Huai'an, China</h5><h5 class="lang-zh">中国淮安</h5><p class="lang-en">Manufacturing Base</p><p class="lang-zh">制造基地</p></div>
+                <div class="global-dot"><div class="dot-icon"><i class="fas fa-flag"></i></div><h5>Hamburg, Germany</h5><p class="lang-en">EU Sales & Service</p><p class="lang-zh">欧洲销售与服务</p></div>
+                <div class="global-dot"><div class="dot-icon"><i class="fas fa-flag"></i></div><h5>Los Angeles, USA</h5><p class="lang-en">US Sales & Warehouse</p><p class="lang-zh">美国销售与仓储</p></div>
+                <div class="global-dot"><div class="dot-icon"><i class="fas fa-industry"></i></div><h5>Pune, India</h5><p class="lang-en">India Manufacturing</p><p class="lang-zh">印度制造基地</p></div>
+                <div class="global-dot"><div class="dot-icon"><i class="fas fa-flag"></i></div><h5>Singapore</h5><p class="lang-en">SEA Regional Hub</p><p class="lang-zh">东南亚区域中心</p></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 16. BOTTOM CTA -->
+    <div class="container bottom-cta">
+        <h2 class="lang-en">Get a Quote in 24 Hours</h2><h2 class="lang-zh">24小时获取报价</h2>
+        <p style="color:var(--text-secondary);margin-bottom:24px;" class="lang-en">Tell us your product idea or target market. Our engineering team will respond within one business day.</p>
+        <p style="color:var(--text-secondary);margin-bottom:24px;" class="lang-zh">告诉我们您的产品构想或目标市场，工程团队将在1个工作日内回复。</p>
+        <a href="报价页面.html" class="btn-primary" style="font-size:18px;padding:14px 36px;"><i class="fas fa-paper-plane"></i> <span class="lang-en">Start Your Project</span><span class="lang-zh">启动项目</span></a>
+    </div>
+
+    <!-- 17. FOOTER -->
+    <footer class="footer"><div class="container"><div class="footer-grid">
+        <div><div class="footer-brand"><div class="footer-logo-icon">P</div><span class="footer-logo-name">PXID</span></div><p class="footer-desc lang-en">Global electric mobility OEM/ODM manufacturer. E-bikes, e-motorcycles, and e-scooters for brands worldwide.</p><p class="footer-desc lang-zh">全球电动出行 OEM/ODM 制造商。为全球品牌提供电动自行车、电动摩托车和电动滑板车。</p></div>
+        <div class="footer-col"><h4><span class="lang-en">Quick Links</span><span class="lang-zh">快速链接</span></h4><ul><li><a href="首页.html"><span class="lang-en">Home</span><span class="lang-zh">首页</span></a></li><li><a href="产品.html"><span class="lang-en">Products</span><span class="lang-zh">产品中心</span></a></li><li><a href="odm 服务.html"><span class="lang-en">ODM Services</span><span class="lang-zh">ODM 服务</span></a></li><li><a href="about us.html"><span class="lang-en">About</span><span class="lang-zh">关于我们</span></a></li><li><a href="新闻页.html"><span class="lang-en">Insights</span><span class="lang-zh">新闻动态</span></a></li><li><a href="报价页面.html"><span class="lang-en">Contact</span><span class="lang-zh">联系我们</span></a></li></ul></div>
+        <div class="footer-col"><h4><span class="lang-en">Products</span><span class="lang-zh">产品中心</span></h4><ul><li><span style="color:var(--text-secondary);font-size:14px;" class="lang-en">Electric Bikes</span><span style="color:var(--text-secondary);font-size:14px;" class="lang-zh">电动自行车</span></li><li><span style="color:var(--text-secondary);font-size:14px;" class="lang-en">Electric Motorcycles</span><span style="color:var(--text-secondary);font-size:14px;" class="lang-zh">电动摩托车</span></li><li><span style="color:var(--text-secondary);font-size:14px;" class="lang-en">Electric Scooters</span><span style="color:var(--text-secondary);font-size:14px;" class="lang-zh">电动滑板车</span></li><li><span style="color:var(--text-secondary);font-size:14px;" class="lang-en">Custom ODM Solutions</span><span style="color:var(--text-secondary);font-size:14px;" class="lang-zh">定制 ODM 解决方案</span></li></ul></div>
+        <div class="footer-col"><h4><span class="lang-en">Contact</span><span class="lang-zh">联系我们</span></h4><ul><li><span class="footer-contact-label"><span class="lang-en">Email</span><span class="lang-zh">邮箱</span></span><span class="footer-contact-val"><a href="mailto:inquiry@pxid.com">inquiry@pxid.com</a></span></li><li><span class="footer-contact-label"><span class="lang-en">Phone</span><span class="lang-zh">电话</span></span><span class="footer-contact-val"><a href="tel:+8618936381099">+86 189 3638 1099</a></span></li><li><span class="footer-contact-label">WhatsApp</span><span class="footer-contact-val"><a href="https://wa.me/8618936381099" target="_blank"><span class="lang-en">Chat on WhatsApp</span><span class="lang-zh">WhatsApp 在线聊天</span></a></span></li><li class="footer-social-divider"><span class="footer-contact-label"><span class="lang-en">WeChat Official</span><span class="lang-zh">微信公众号</span></span><span class="footer-contact-val"><span>PXID品向制造</span></span></li><li><span class="footer-contact-label"><span class="lang-en">Video Channel</span><span class="lang-zh">视频号</span></span><span class="footer-contact-val"><span>品向出行</span></span></li><li><span class="footer-contact-label"><span class="lang-en">Alibaba International</span><span class="lang-zh">阿里巴巴国际站</span></span><span class="footer-contact-val"><a href="https://pxid.en.alibaba.com" target="_blank">pxid.en.alibaba.com</a></span></li></ul></div>
+    </div><div class="footer-bottom"><span>© 2026 PXID. <span class="lang-en">All rights reserved.</span><span class="lang-zh">保留所有权利。</span></span><span>UL · EN · CE · ISO <span class="lang-en">Compliant Manufacturing</span><span class="lang-zh">合规制造</span></span></div></div></footer>
+
+    <div class="mobile-cta-fixed"><a href="报价页面.html" class="btn-primary"><i class="fas fa-envelope"></i> <span class="lang-en">Get a Quote</span><span class="lang-zh">获取报价</span></a></div>
+
+    <!-- 18. WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/8618936381099" target="_blank" class="whatsapp-float" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+        <button class="back-to-top" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script src="js/common.js"></script>
+    <script src="js/seo.js" data-seo-page="home" defer></script>
+    <script src="js/pages/home-faq-fix-20260706.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.DS_Store
+._*
+node_modules/
+*.log
+.codebuddy/
+.workbuddy/
+.uploads/
+
+# 大视频文件不纳入 Git（已在 COS 上）
+*.mp4
+hero-video.mp4
+PX-3-video1.mp4
+urban-p3-video.mp4
+odm-hero-video.mp4
