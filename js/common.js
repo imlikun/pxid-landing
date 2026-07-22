@@ -200,3 +200,41 @@ function toggleScheme() {
     });
 })();
 
+/* ---------- 视频懒加载 (IntersectionObserver) ---------- */
+(function () {
+    // 非 hero 视频：滚动进入视口才加载播放（首屏 hero 视频用 autoplay 立即播放，配合 faststart + 服务器 Range 实现边下边播）
+    var lazyVideos = document.querySelectorAll('video[preload="none"]:not(#heroVideo)');
+    if (lazyVideos.length && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.play().catch(function () {});
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.25 });
+        lazyVideos.forEach(function (video) { observer.observe(video); });
+    }
+})();
+
+/* ---------- 背景图懒加载 (IntersectionObserver) ---------- */
+(function () {
+    var lazyBg = document.querySelectorAll('[data-bg]');
+    if (!lazyBg.length) return;
+    if (!('IntersectionObserver' in window)) {
+        // 不支持 IO 时直接加载，保证降级可用
+        lazyBg.forEach(function (el) { el.style.backgroundImage = el.dataset.bg; });
+        return;
+    }
+    var bgObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                var el = entry.target;
+                el.style.backgroundImage = el.dataset.bg;
+                bgObserver.unobserve(el);
+            }
+        });
+    }, { rootMargin: '200px' });   // 提前 200px 加载，避免滚动白屏
+    lazyBg.forEach(function (el) { bgObserver.observe(el); });
+})();
+

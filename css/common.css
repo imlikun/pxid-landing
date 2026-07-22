@@ -1070,3 +1070,11 @@ body.mobile-menu-open { overflow:hidden; }
   }
 }
 
+/* Font Awesome 内联 SVG 替代样式（去除了 100KB 全量 CSS 依赖） */
+.svg-inline--fa {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+

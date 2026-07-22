@@ -25,7 +25,7 @@
         "url": BASE_URL,
         "logo": SITE_LOGO,
         "description": "PXID is a global electric mobility OEM/ODM manufacturer specializing in e-bikes, e-motorcycles, and e-scooters. 13+ years of manufacturing experience, 40+ R&D engineers, 200+ international patents, 200K+ units/year capacity.",
-        "foundingDate": "2013",
+        "foundingDate": "2011",
         "slogan": "Your Brand, Our Factory",
         "email": "inquiry@pxid.com",
         "telephone": "+86-189-3638-1099",
@@ -68,7 +68,7 @@
     var PAGE_CONFIG = {
         'home': {
             title: 'PXID – Smart Mobility OEM/ODM Manufacturer | E-Bikes, E-Scooters, E-Motorcycles',
-            description: 'PXID is a leading OEM/ODM manufacturer of electric bikes, scooters, and motorcycles since 2013. 40+ R&D engineers, 200+ patents, 200K+ units/year. MOQ from 50 units. Get a quote in 24 hours.',
+            description: 'PXID is a leading OEM/ODM manufacturer of electric bikes, scooters, and motorcycles since 2011. 40+ R&D engineers, 200+ patents, 200K+ units/year. MOQ from 50 units. Get a quote in 24 hours.',
             keywords: 'electric bike manufacturer, e-bike OEM, e-scooter ODM, electric motorcycle factory, OEM ODM manufacturer China, PXID, custom e-bike, electric mobility, mobility OEM, electric vehicle manufacturing',
             type: 'website',
             schema: 'home'
@@ -95,7 +95,7 @@
             schema: 'news'
         },
         'about': {
-            title: 'About PXID – Factory, R&D, Certifications | Electric Mobility OEM/ODM Manufacturer Since 2013',
+            title: 'About PXID – Factory, R&D, Certifications | Electric Mobility OEM/ODM Manufacturer Since 2011',
             description: 'Learn about PXID: 13+ years OEM/ODM experience, 40+ R&D engineers, 200+ patents, 25,000㎡ smart factory. ISO 9001, CE, UL, EN15194 certified. Trusted by 30+ global brands.',
             keywords: 'about PXID, electric bike factory, OEM manufacturer history, R&D team, manufacturing certifications, ISO 9001, CE UL certified, electric mobility company, Changzhou manufacturer',
             type: 'website',
